@@ -129,3 +129,11 @@ MAILERS = {
 }
 
 LOGIN_URL = 'users:login'
+
+# ================= МЕДИАФАЙЛЫ =================
+# URL, по которому браузер будет запрашивать файлы (например, /media/trainers/photo.jpg)
+MEDIA_URL = '/media/'
+
+# Физический путь на диске, где хранятся загруженные файлы
+# BASE_DIR — корень проекта (там, где manage.py)
+MEDIA_ROOT = BASE_DIR / 'media'

@@ -4,6 +4,9 @@
 
 {% block content %}
 <h1>{{ trainer.first_name }} {{ trainer.last_name }}</h1>
+{% if trainer.photo %}
+    <img src="{{ trainer.photo.url}}" alt="{{ trainer.first_name }}" style='max=width: 200px;'>
+{% endif %}
 <p>{{ trainer.specialization }}</p>
 <p>Опыт: {{ trainer.experience }} лет</p>
 <p>{{ trainer.description }}</p>
