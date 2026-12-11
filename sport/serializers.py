@@ -14,7 +14,7 @@ class SlotSerializer(serializers.ModelSerializer):
     trainer = TrainerSerializer(read_only=True)  # вложенный объект, только чтение
     
     class Meta:
-        mosel = Slot
+        model = Slot
         fields = ['id', 'trainer', 'date', 'start_time', 'end_time', 'is_booked']
         
         
